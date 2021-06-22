@@ -11,7 +11,7 @@ To use this, you must include the 2 files : `videoplayer.js` and `videoplayer.cs
 After include the files, you must create a `div` with the class `videoplayer`. In this div, you must include the video with the class `video`.
 
 Example : 
-><div class="videoplayer">
+> <div class="videoplayer">
 > 
 > <video src="video.mp4" class="video"></video>
 > 
